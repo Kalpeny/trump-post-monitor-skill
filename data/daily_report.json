@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T21:40:09Z",
-  "posts_today": 4,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T21:35:27Z",
+  "posts_today": 12,
   "latest_post": {
-    "time": "2026-12-05T20:53",
-    "content_preview": "Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort"
+    "time": "2026-12-06T19:59",
+    "content_preview": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117741136572533672Floyd is great, and lik"
   },
   "signals_detected": [],
-  "models_triggered": 1,
+  "models_triggered": 3,
   "direction_summary": {
-    "LONG": 0,
-    "SHORT": 1,
-    "consensus": "BEARISH"
+    "LONG": 3,
+    "SHORT": 0,
+    "consensus": "BULLISH"
   },
   "historical_hit_rate": {
     "verified": 12,
@@ -23,19 +23,40 @@
     "close": 7297.07
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-05\nPosts today: 4 | Models triggered: 1\nSignals: None\nConsensus: 0 LONG vs 1 SHORT\nHistorical hit rate: 91.7% (11/12)\nLatest post: Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort",
-    "zh": "川普密碼每日報告 -- 2026-12-05\n今日推文: 4 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 0 組看多 vs 1 組看空\n歷史命中率: 91.7% (11/12)\n最新推文: Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort",
-    "ja": "トランプ・コード日次レポート -- 2026-12-05\n本日の投稿: 4件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 1組ショート\n過去の的中率: 91.7% (11/12)\n最新投稿: Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort"
+    "en": "Trump Code Daily Report -- 2026-12-06\nPosts today: 12 | Models triggered: 3\nSignals: None\nConsensus: 3 LONG vs 0 SHORT\nHistorical hit rate: 91.7% (11/12)\nLatest post: RT: https://truthsocial.com/users/realDonaldTrump/statuses/117741136572533672Floyd is great, and lik",
+    "zh": "川普密碼每日報告 -- 2026-12-06\n今日推文: 12 篇 | 觸發模型: 3 組\n偵測信號: 無\n共識方向: 3 組看多 vs 0 組看空\n歷史命中率: 91.7% (11/12)\n最新推文: RT: https://truthsocial.com/users/realDonaldTrump/statuses/117741136572533672Floyd is great, and lik",
+    "ja": "トランプ・コード日次レポート -- 2026-12-06\n本日の投稿: 12件 | トリガーモデル: 3組\n検出シグナル: なし\nコンセンサス: 3組ロング vs 0組ショート\n過去の的中率: 91.7% (11/12)\n最新投稿: RT: https://truthsocial.com/users/realDonaldTrump/statuses/117741136572533672Floyd is great, and lik"
   },
   "triggered_rules_sample": [
     {
       "features": [
-        "kw_america_first",
-        "kw_beautiful",
-        "kw_terrible"
+        "kw_dow_2plus",
+        "open_interest_rate"
       ],
-      "direction": "SHORT",
-      "hold": 3,
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_dow_2plus",
+        "kw_interest_rate",
+        "open_interest_rate"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_dow_2plus",
+        "open_dow",
+        "open_interest_rate"
+      ],
+      "direction": "LONG",
+      "hold": 2,
       "train_wr": 100.0,
       "test_wr": 100.0
     }

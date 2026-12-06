@@ -2913,5 +2913,14 @@
     "short": 1,
     "signals": [],
     "consensus": "BEARISH"
+  },
+  {
+    "date": "2026-12-06",
+    "posts": 12,
+    "triggered": 3,
+    "long": 3,
+    "short": 0,
+    "signals": [],
+    "consensus": "BULLISH"
   }
 ]
