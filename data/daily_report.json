@@ -1,12 +1,14 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T18:35:21Z",
-  "posts_today": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T18:40:59Z",
+  "posts_today": 2,
   "latest_post": {
-    "time": "2026-12-26T01:53",
-    "content_preview": "New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi"
+    "time": "2026-12-27T18:21",
+    "content_preview": "Iran says that their Nuclear Activity is \"stronger than before.\" What is that all about? President D"
   },
-  "signals_detected": [],
+  "signals_detected": [
+    "IRAN"
+  ],
   "models_triggered": 0,
   "direction_summary": {
     "LONG": 0,
@@ -23,9 +25,9 @@
     "close": 7430.93
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-26\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 66.7% (12/18)\nLatest post: New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi",
-    "zh": "川普密碼每日報告 -- 2026-12-26\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 66.7% (12/18)\n最新推文: New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi",
-    "ja": "トランプ・コード日次レポート -- 2026-12-26\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 66.7% (12/18)\n最新投稿: New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi"
+    "en": "Trump Code Daily Report -- 2026-12-27\nPosts today: 2 | Models triggered: 0\nSignals: IRAN\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 66.7% (12/18)\nLatest post: Iran says that their Nuclear Activity is \"stronger than before.\" What is that all about? President D",
+    "zh": "川普密碼每日報告 -- 2026-12-27\n今日推文: 2 篇 | 觸發模型: 0 組\n偵測信號: 伊朗\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 66.7% (12/18)\n最新推文: Iran says that their Nuclear Activity is \"stronger than before.\" What is that all about? President D",
+    "ja": "トランプ・コード日次レポート -- 2026-12-27\n本日の投稿: 2件 | トリガーモデル: 0組\n検出シグナル: イラン\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 66.7% (12/18)\n最新投稿: Iran says that their Nuclear Activity is \"stronger than before.\" What is that all about? President D"
   },
   "triggered_rules_sample": []
 }
