@@ -1,12 +1,14 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T20:31:21Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:46:06Z",
   "posts_today": 2,
   "latest_post": {
-    "time": "2026-12-30T13:49",
-    "content_preview": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just rel"
+    "time": "2026-12-31T19:19",
+    "content_preview": "The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as th"
   },
-  "signals_detected": [],
+  "signals_detected": [
+    "IRAN"
+  ],
   "models_triggered": 0,
   "direction_summary": {
     "LONG": 0,
@@ -19,13 +21,13 @@
     "rate": 66.7
   },
   "sp500_latest": {
-    "date": "2026-12-30",
-    "close": 7322.81
+    "date": "2026-12-31",
+    "close": 7257.59
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-30\nPosts today: 2 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 66.7% (12/18)\nLatest post: I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just rel",
-    "zh": "川普密碼每日報告 -- 2026-12-30\n今日推文: 2 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 66.7% (12/18)\n最新推文: I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just rel",
-    "ja": "トランプ・コード日次レポート -- 2026-12-30\n本日の投稿: 2件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 66.7% (12/18)\n最新投稿: I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just rel"
+    "en": "Trump Code Daily Report -- 2026-12-31\nPosts today: 2 | Models triggered: 0\nSignals: IRAN\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 66.7% (12/18)\nLatest post: The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as th",
+    "zh": "川普密碼每日報告 -- 2026-12-31\n今日推文: 2 篇 | 觸發模型: 0 組\n偵測信號: 伊朗\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 66.7% (12/18)\n最新推文: The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as th",
+    "ja": "トランプ・コード日次レポート -- 2026-12-31\n本日の投稿: 2件 | トリガーモデル: 0組\n検出シグナル: イラン\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 66.7% (12/18)\n最新投稿: The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as th"
   },
   "triggered_rules_sample": []
 }
